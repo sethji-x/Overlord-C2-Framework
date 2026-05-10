@@ -1,0 +1,7 @@
+dist/
+build/
+*.exe
+*.avi
+*.mp4
+__pycache__/
+.vscode/

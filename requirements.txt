@@ -1,0 +1,7 @@
+pynput
+opencv-python
+numpy
+requests
+mss
+pygetwindow
+pyautogui
